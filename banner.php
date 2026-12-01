@@ -1,7 +1,7 @@
 <?php
 $today = date("Y-m-d H:i:s");
 $internshipEndDate = "2026-11-23 23:59:59";
-$animate2026 = "2026-11-30 23:59:59";
+$animate2026 = "2026-12-07 23:59:59";
 
 if($today <= $internshipEndDate){
 echo '   
@@ -32,7 +32,7 @@ echo '
          <div  style="margin-bottom:5px; border-bottom:none; width:90%; background-color:transparent;">
 
           <a href="https://animate2026.fossee.in/" target="_blank">
-          <img src="https://static.fossee.in/focal/banners/anim26_reg_extension.png">
+          <img src="https://static.fossee.in/focal/banners/webnr02.png>
            </a> 
     
        </div> 
