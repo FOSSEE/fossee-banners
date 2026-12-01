@@ -32,7 +32,7 @@ echo '
          <div  style="margin-bottom:5px; border-bottom:none; width:90%; background-color:transparent;">
 
           <a href="https://animate2026.fossee.in/" target="_blank">
-          <img src="https://static.fossee.in/focal/banners/webnr02.png>
+          <img src="https://static.fossee.in/focal/banners/webnr02.png">
            </a> 
     
        </div> 
